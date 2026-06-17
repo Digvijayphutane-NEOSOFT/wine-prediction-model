@@ -1,0 +1,5 @@
+outs:
+- md5: 04c9c5da2b432fbd95cacc9559d06c61
+  size: 331
+  hash: md5
+  path: wine_sample.csv
